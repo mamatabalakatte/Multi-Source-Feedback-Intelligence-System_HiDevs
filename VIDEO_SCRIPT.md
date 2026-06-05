@@ -3,6 +3,8 @@
 **Duration**: 3 minutes (180 seconds)  
 **Audience**: Developers, Product Managers, Stakeholders  
 **Format**: Screen recording with voiceover
+video: https://youtu.be/HYIHlB3tcB0
+
 
 ---
 
